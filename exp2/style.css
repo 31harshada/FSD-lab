@@ -1,0 +1,66 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+}
+
+.container {
+  display: flex;
+  width: 80%;
+  margin: 30px auto;
+  background: white;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar {
+  width: 30%;
+  background-color: #2e3a8c;
+  color: white;
+  padding: 20px;
+}
+
+.profile {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto 15px;
+}
+
+.sidebar h2 {
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.title {
+  text-align: center;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.sidebar h3 {
+  margin-top: 20px;
+  border-bottom: 1px solid white;
+  padding-bottom: 5px;
+}
+
+.sidebar p {
+  font-size: 14px;
+}
+
+.content {
+  width: 70%;
+  padding: 30px;
+}
+
+.content h2 {
+  color: #2e3a8c;
+}
+
+.content ul {
+  padding-left: 20px;
+}
+
+hr {
+  margin: 20px 0;
+}
