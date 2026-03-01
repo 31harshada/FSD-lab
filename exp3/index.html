@@ -1,0 +1,56 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Student Registration Form</title>
+    <script src="script.js"></script>
+    <style>
+      body {
+        font-family: Arial;
+        background-color: #f4f4f4;
+      }
+
+      .form-container {
+        width: 400px;
+        margin: 50px auto;
+        background: white;
+        padding: 20px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      }
+
+      input {
+        width: 100%;
+        padding: 8px;
+        margin: 10px 0;
+      }
+
+      button {
+        width: 100%;
+        padding: 10px;
+        background: #2e3a8c;
+        color: white;
+        border: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="form-container">
+      <h2>Student Registration</h2>
+
+      <form onsubmit="return validateForm();">
+        <label>Name:</label>
+        <input type="text" id="name" />
+
+        <label>Email:</label>
+        <input type="text" id="email" />
+
+        <label>Password:</label>
+        <input type="password" id="password" />
+
+        <label>Mobile:</label>
+        <input type="text" id="mobile" />
+
+        <button type="submit">Register</button>
+      </form>
+    </div>
+  </body>
+</html>
